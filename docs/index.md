@@ -1,12 +1,5 @@
 title: "DOFUS : guide complet de l'univers, des serveurs et de la communauté" description: "Explorez l'univers de DOFUS, découvrez les serveurs privés, les différentes versions du MMORPG et les ressources incontournables pour les aventuriers du Monde des Douze." keywords:
 
-    DOFUS
-    serveur DOFUS
-    serveur privé DOFUS
-    liste serveurs DOFUS
-    DOFUS Rétro
-    communauté DOFUS
-    guide DOFUS
 
 DOFUS : plongez dans l'univers du Monde des Douze
 
