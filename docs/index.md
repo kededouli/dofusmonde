@@ -1,111 +1,113 @@
-title: "DOFUS : guide complet de l'univers, des serveurs et de la communauté" description: "Explorez l'univers de DOFUS, découvrez les serveurs privés, les différentes versions du MMORPG et les ressources incontournables pour les aventuriers du Monde des Douze." keywords:
+# Choisir un serveur privé DOFUS sans perdre son temps (ni son compte)
 
+Tout joueur qui a testé des serveurs privés DOFUS connaît le scénario : on s'installe, on monte un personnage pendant des semaines… et le serveur ferme, wipe, ou se vide. Cette page ne liste pas « les meilleurs serveurs ». Elle propose une **méthode** pour trier les projets avant de s'y investir, quelle que soit la version que vous cherchez.
 
-DOFUS : plongez dans l'univers du Monde des Douze
+!!! info "En bref"
+    1. Choisissez d'abord une **époque** (1.29, 2.x, Dofus 3), ensuite un **style** (PvM, PvP, cheat, monocompte, héroïque).
+    2. Vérifiez **quatre signaux** : ancienneté sans wipe, activité réelle, rythme des mises à jour, contenu de la boutique.
+    3. Ne réutilisez **jamais** vos identifiants Ankama.
 
-Depuis ses débuts, DOFUS s'est imposé comme un MMORPG incontournable pour de nombreux joueurs francophones. Développé par Ankama, ce jeu de rôle en ligne propose un univers fantastique dans lequel se mêlent exploration, combats tactiques, artisanat, commerce et aventures collectives.
+---
 
-Le Monde des Douze possède une identité unique. Chaque aventurier peut choisir sa classe, développer ses compétences, découvrir de nouvelles régions et partir à la recherche des légendaires Dofus.
+## 1. Les cinq questions à se poser avant de chercher
 
-Que vous soyez un nouveau joueur ou un ancien aventurier nostalgique, DOFUS propose de nombreuses possibilités pour construire votre propre expérience.
+On perd souvent du temps parce qu'on compare des serveurs qui ne visent pas le même public. Répondez d'abord à ces questions.
 
-Au fil des années, le jeu a également donné naissance à une communauté particulièrement active, composée de passionnés, de créateurs de contenu et de joueurs qui continuent de faire vivre cet univers.
-Les différentes versions de DOFUS
+| Question | Si vous répondez… | Vous cherchez plutôt… |
+|---|---|---|
+| Quels souvenirs de DOFUS voulez-vous retrouver ? | Avant 2010, combats « à l'ancienne » | Un serveur **Rétro 1.29** |
+| | Le DOFUS moderne, Frigost et après | Un serveur **2.x** (souvent 2.73) |
+| | Le client actuel | Un serveur **Dofus 3 / Unity**, une scène encore très jeune |
+| Combien de temps par semaine ? | Quelques heures | Rates élevés, voire **cheat** |
+| | Beaucoup, sur la durée | Progression lente, **PvM** ou **semi-like** |
+| Seul ou en groupe ? | Je joue ma team | **Multicompte** ou **mode héros** |
+| | Je veux dépendre des autres | **Monocompte** |
+| Qu'est-ce qui vous motive ? | Les donjons, les succès | Un serveur **PvM** |
+| | Le combat entre joueurs | Un serveur **PvP** avec un calendrier de tournois |
+| Quelle tolérance au risque ? | Je veux pouvoir tout perdre | Un serveur **héroïque** (mort définitive) |
 
-L'univers de DOFUS a évolué au fil du temps et propose plusieurs expériences adaptées aux préférences des joueurs.
-DOFUS Unity
+Cette grille réduit souvent une centaine de projets à cinq ou six candidats.
 
-DOFUS Unity représente la nouvelle génération du MMORPG. Cette version apporte une évolution technique et graphique tout en conservant les mécaniques fondamentales qui ont fait le succès du jeu.
-DOFUS Rétro
+---
 
-Les joueurs nostalgiques peuvent retrouver une expérience inspirée de la version historique 1.29 grâce à DOFUS Rétro.
+## 2. Les quatre signaux qui comptent vraiment
 
-Cette version conserve une approche particulière de la progression, des combats et de l'économie, qui rappelle les premières années du MMORPG.
-DOFUS Touch
+### Ancienneté sans wipe
+Un serveur ouvert depuis longtemps sans remise à zéro offre plus de garanties que n'importe quelle annonce. Cherchez la **date d'ouverture réelle**, pas celle de la dernière « grande réouverture ».
 
-DOFUS Touch propose une expérience adaptée aux appareils mobiles. Elle permet de retrouver l'univers du jeu sur smartphone et tablette.
-Serveur DOFUS : comment choisir son serveur ?
+### Activité réelle de la communauté
+Un nombre de membres Discord se gonfle facilement. Les messages ne mentent pas. Regardez :
 
-Le choix du serveur représente une étape importante pour profiter pleinement de son aventure.
+- le canal de recherche de groupe aux heures de pointe ;
+- le délai de réponse du staff au support ;
+- la date du dernier événement organisé.
 
-Selon la version, les règles, la population et les fonctionnalités disponibles, l'expérience peut être très différente. Certains joueurs recherchent une progression classique, tandis que d'autres préfèrent les anciennes versions ou les mécaniques personnalisées.
+### Rythme des mises à jour
+Un changelog régulier est le meilleur indicateur que l'équipe est encore investie. Trois mois sans nouvelle : prudence.
 
-Les serveurs privés DOFUS constituent également une alternative indépendante pour découvrir d'autres façons de jouer.
+### Ce que vend la boutique
+Une boutique cosmétique ne pose pas de problème d'équilibre. Si elle vend de l'équipement, de l'expérience ou des kamas, votre progression dépendra du portefeuille des autres joueurs. Pour un serveur PvP, c'est rédhibitoire.
 
-Pour comparer les différents projets, découvrir de nouvelles communautés et consulter une [liste des serveurs privés DOFUS](https://serveur-liste.com/), les joueurs peuvent notamment se tourner vers des répertoires spécialisés.
+---
 
-Ces plateformes permettent de découvrir différents environnements de jeu et de mieux se renseigner avant de rejoindre un projet.
+## 3. Lire un classement intelligemment
 
-Avant de choisir un serveur, il est recommandé de vérifier son activité, sa stabilité, ses fonctionnalités et ses conditions d'accès. Les serveurs privés sont indépendants et ne sont pas des services officiels d'Ankama.
-Bien débuter sur un serveur DOFUS
+Un classement de serveurs est utile si on sait ce qu'il mesure. Deux informations sont à distinguer :
 
-Commencer une nouvelle aventure dans le Monde des Douze peut parfois sembler complexe. Entre le choix de la classe, les caractéristiques, les équipements, les métiers et les quêtes, les nouveaux joueurs doivent assimiler plusieurs mécaniques.
+- **Le serveur existe-t-il vraiment ?** Beaucoup d'annuaires acceptent n'importe quelle inscription, y compris des projets jamais ouverts. Privilégiez une liste qui indique **la date à laquelle quelqu'un s'est réellement connecté** au serveur.
+- **Le serveur est-il populaire en ce moment ?** Les votes sur une fenêtre glissante, par exemple 30 jours, reflètent l'activité récente mieux qu'un total cumulé depuis des années.
 
-Pour progresser efficacement, voici quelques conseils :
+C'est pour cette raison que nous utilisons le [classement des serveurs privés DOFUS de Serveur Liste](https://serveur-liste.com/serveur-prive-dofus/) comme point de départ. Chaque serveur n'y entre qu'après une connexion vérifiée et datée. Ensuite, ce sont les votes des joueurs qui fixent l'ordre. Le classement couvre aussi bien le Rétro que la 2.x et Dofus 3.
 
-    Choisir une classe correspondant à son style de jeu.
-    Comprendre le fonctionnement des combats tactiques.
-    Explorer les premières zones et accomplir les quêtes.
-    Développer ses métiers pour générer des kamas.
-    Améliorer progressivement son équipement.
-    Découvrir les donjons et leurs récompenses.
-    Rejoindre une guilde pour profiter de l'expérience collective.
+!!! tip "Astuce"
+    Un serveur très haut en votes mais avec peu de joueurs connectés sur son Discord mérite un second regard. À l'inverse, un nouveau serveur peut être très actif avant d'avoir accumulé des votes. Croisez toujours les deux signaux.
 
-Pour aller plus loin, les nouveaux aventuriers peuvent consulter ce [guide pour débuter sur DOFUS](https://www.patreon.com/serveurliste/posts/debuter-sur-un-163911989) et découvrir les serveurs.
+---
 
-Bien comprendre les mécaniques de progression permet de profiter davantage de son aventure, particulièrement lorsqu'on découvre une nouvelle version ou un serveur indépendant.
-Communauté DOFUS : les joueurs font vivre le jeu
+## 4. Signaux d'alerte
 
-La communauté constitue une partie essentielle de l'identité de DOFUS.
+| Vous voyez… | Ce que ça signifie souvent |
+|---|---|
+| « Ouverture imminente » depuis des mois | Projet qui n'ouvrira peut-être jamais |
+| Compteur de connectés affiché en jeu, sans autre preuve | Population possiblement gonflée |
+| Client à télécharger depuis un lien Discord ou un site tiers | Risque de malware : ne téléchargez que depuis le site du projet |
+| « Serveur privé Dofus Touch » sous forme d'APK | Très souvent un faux, ou un vol d'identifiants |
+| Wipes « saisonniers » non annoncés à l'avance | Économie jetable |
+| Catalogue de boutique non public | Pay-to-win probable |
 
-Depuis les premières années du jeu, les aventuriers partagent leurs expériences, publient des guides, créent des illustrations et échangent leurs connaissances.
+---
 
-Les réseaux sociaux contribuent également à faire vivre cet univers en dehors des sessions de jeu.
+## 5. Sécurité du compte : les trois règles
 
-Les amateurs de créations graphiques et de contenus visuels peuvent notamment découvrir une collection d'inspirations et d'illustrations autour de [DOFUS sur Pinterest](https://www.pinterest.com/youcaoud/).
+1. **Ne jamais** saisir vos identifiants Ankama sur un serveur privé, un launcher ou un site non officiel.
+2. Utilisez une **adresse e-mail et un mot de passe dédiés** aux serveurs privés.
+3. Activez l'authentification à deux facteurs sur votre compte Ankama officiel.
 
-Pour suivre des publications et découvrir des informations liées à l'écosystème communautaire, il est également possible de consulter [l'Observatoire DOFUS](https://bsky.app/profile/observatoire.bsky.social) et ses actualités sur Bluesky.
+---
 
-Ces espaces permettent de découvrir différentes facettes de la communauté et de rester connecté à l'univers des passionnés.
-Actualités et documentation autour de DOFUS
+## 6. Ce qu'il faut savoir sur le cadre légal
 
-Pour mieux comprendre le MMORPG, il est intéressant de consulter différentes ressources spécialisées.
+Les serveurs privés ne sont **pas des services officiels** et ne sont pas autorisés par Ankama. Les actions en justice connues ont visé des personnes qui exploitaient ces serveurs, pas des joueurs. Un projet qui fait payer ses joueurs ou se fait passer pour le jeu officiel prend davantage de risques, et vous avec lui : un serveur qui ferme du jour au lendemain emporte votre progression.
 
-Les articles et publications permettent d'approfondir certains sujets, de découvrir des analyses et de mieux comprendre les projets qui gravitent autour du jeu.
+---
 
-La documentation communautaire joue un rôle important pour transmettre les connaissances entre joueurs et permettre aux nouveaux aventuriers de découvrir les différentes facettes du jeu.
-Twitch et contenus vidéo autour des serveurs DOFUS
+## 7. Rester informé sans tout surveiller
 
-Les contenus vidéo représentent également un excellent moyen de découvrir l'expérience d'autres joueurs.
+La scène bouge vite : ouvertures, wipes, fermetures, changements de version. Plutôt que de surveiller dix Discord, vous pouvez suivre [l'Observatoire, le fil d'actualité des serveurs DOFUS sur Bluesky](https://bsky.app/profile/observatoire.bsky.social), qui relaie ces mouvements au fil de l'eau.
 
-Les diffusions en direct permettent de suivre des aventures, de découvrir des projets et d'échanger avec une communauté partageant les mêmes centres d'intérêt.
+---
 
-Les joueurs intéressés par cet univers peuvent retrouver la chaîne [Twitch de Serveur Liste](https://www.twitch.tv/serveurliste/about) consacrée à la découverte des serveurs.
+## FAQ
 
-Ce type de contenu permet de découvrir les différentes expériences proposées autour du MMORPG et de suivre les initiatives communautaires.
-Pourquoi DOFUS continue-t-il de passionner les joueurs ?
+**Peut-on être banni du jeu officiel pour avoir joué sur un serveur privé ?**
+Les deux univers sont séparés : un serveur privé n'a pas accès à votre compte Ankama. Le vrai risque vient de la réutilisation de vos identifiants (voir section 5).
 
-La longévité de DOFUS repose sur plusieurs éléments qui ont marqué différentes générations de joueurs.
+**Rétro ou 2.x, comment trancher ?**
+Fiez-vous à vos souvenirs. Si vous avez commencé avant 2010, le Rétro vous parlera davantage. Si vous connaissez le jeu moderne, la 2.x vous dépaysera moins.
 
-Son système de combat tactique apporte une dimension stratégique, tandis que son économie repose sur les échanges et les interactions entre aventuriers.
+**Un serveur « cheat » vaut-il le coup ?**
+Oui pour tester des builds ou faire du PvP rapidement. Non si vous cherchez une aventure sur la durée : ces serveurs se renouvellent très vite.
 
-Chaque joueur peut également se fixer ses propres objectifs :
+---
 
-    Collectionner les Dofus.
-    Terminer les donjons les plus difficiles.
-    Développer ses métiers.
-    Accumuler des kamas.
-    Obtenir des équipements rares.
-    Explorer de nouvelles régions.
-    Participer aux activités communautaires.
-
-La diversité des activités permet à chacun de construire une aventure différente, avec son propre rythme et ses objectifs.
-Conclusion : partez à la découverte du Monde des Douze
-
-DOFUS est bien plus qu'un simple MMORPG. Son univers, ses mécaniques de jeu et sa communauté ont permis de construire un écosystème particulièrement riche.
-
-Que vous souhaitiez retrouver les sensations de DOFUS Rétro, découvrir les évolutions modernes du jeu ou explorer les projets indépendants, de nombreuses possibilités s'offrent à vous.
-
-Prenez le temps de découvrir les différentes versions, de comparer les expériences et d'échanger avec les autres aventuriers.
-
-Préparez votre équipement, choisissez votre aventure et partez à la découverte du Monde des Douze !
+<small>*Transparence : cette page est rédigée par des membres de la communauté liés à Serveur Liste et à l'Observatoire. Les conseils ci-dessus s'appliquent quel que soit l'outil que vous utilisez. DOFUS est une marque d'Ankama. Cette page n'est ni affiliée à Ankama ni approuvée par Ankama.*</small>
